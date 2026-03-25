@@ -464,5 +464,4 @@ Password: password123
 ```
 
 The seed creates tasks spread across the last 30 days with varied priorities, statuses, and realistic completion timestamps to populate the analytics dashboard immediately.
-#   t a s k - m a n a g e m e n t 2 1  
- 
+#
